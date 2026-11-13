@@ -1,0 +1,45 @@
+{
+  "name": "blunt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A skill that puts the decision first in long engineering messages, plus a deterministic evaluator for its output.",
+  "license": "Apache-2.0",
+  "author": "Pete Watters",
+  "type": "module",
+  "bin": {
+    "blunt-eval": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "skills"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@12.18.0",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.build.json",
+    "eval:fixture": "tsx src/cli.ts --source examples/library-upgrade/source.md --rewrite examples/library-upgrade/rewrite.md"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "24.19.2",
+    "eslint": "10.14.0",
+    "prettier": "3.10.1",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.72.2",
+    "vitest": "5.1.0"
+  }
+}
