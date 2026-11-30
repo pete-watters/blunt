@@ -1,2 +1,14 @@
+# Supply-chain baseline: https://github.com/cteic/foundry/blob/dev/docs/install-policy.md
+minimumReleaseAge: 4320
+minimumReleaseAgeExclude:
+  - "@cteic/*"
+minimumReleaseAgeStrict: true
+strictDepBuilds: true
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
+engineStrict: true
+# pnpm 12 otherwise writes a second YAML document into pnpm-lock.yaml,
+# which GitHub's dependency graph and Dependabot read as zero dependencies.
+pmOnFail: ignore
 allowBuilds:
   esbuild: false
