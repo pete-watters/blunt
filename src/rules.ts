@@ -1,9 +1,9 @@
-export const MODES = ["rewrite", "draft", "status"] as const;
+export const MODES = ['rewrite', 'draft', 'status'] as const;
 
 export type Mode = (typeof MODES)[number];
 
 export interface ModeRule {
-  lead: "Decision" | "Status";
+  lead: 'Decision' | 'Status';
   foldRequiredAboveWords: number | null;
   maxRatio: number | null;
   maxVisibleWords: number | null;
@@ -11,19 +11,19 @@ export interface ModeRule {
 
 export const MODE_RULES: Readonly<Record<Mode, ModeRule>> = {
   rewrite: {
-    lead: "Decision",
+    lead: 'Decision',
     foldRequiredAboveWords: 80,
     maxRatio: 0.5,
     maxVisibleWords: null,
   },
   draft: {
-    lead: "Decision",
+    lead: 'Decision',
     foldRequiredAboveWords: null,
     maxRatio: null,
     maxVisibleWords: 120,
   },
   status: {
-    lead: "Status",
+    lead: 'Status',
     foldRequiredAboveWords: null,
     maxRatio: null,
     maxVisibleWords: 50,

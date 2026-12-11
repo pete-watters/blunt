@@ -34,13 +34,16 @@
     "eval:fixture": "tsx src/cli.ts --source examples/library-upgrade/source.md --rewrite examples/library-upgrade/rewrite.md"
   },
   "devDependencies": {
-    "@eslint/js": "10.0.1",
+    "@cteic/eslint-config": "3.0.1",
+    "@cteic/prettier-config": "1.1.1",
+    "@cteic/tsconfig": "1.0.2",
+    "@cteic/vitest-config": "1.0.2",
     "@types/node": "24.19.2",
+    "@vitest/coverage-v8": "5.1.0",
     "eslint": "10.14.0",
     "prettier": "3.10.1",
     "tsx": "4.23.15",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.2",
     "vitest": "5.1.0"
   }
 }
