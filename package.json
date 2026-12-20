@@ -23,7 +23,7 @@
     "node": ">=24",
     "pnpm": ">=12.23.0"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.30.1",
   "scripts": {
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -38,12 +38,12 @@
     "@cteic/prettier-config": "1.1.2",
     "@cteic/tsconfig": "1.0.2",
     "@cteic/vitest-config": "1.0.2",
-    "@types/node": "24.19.2",
-    "@vitest/coverage-v8": "5.1.0",
-    "eslint": "10.14.0",
-    "prettier": "3.10.1",
-    "tsx": "4.23.15",
+    "@types/node": "24.19.5",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
     "typescript": "6.0.3",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
